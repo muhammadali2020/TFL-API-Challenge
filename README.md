@@ -33,4 +33,4 @@ An IDE is not required to run the tests. Network access to NuGet and DummyJSON i
 
 ## AI disclosure
 
-OpenAI ChatGPT was used to generate this project, including the C# client and step bindings, the Gherkin features, the workflow and this README.
+I used ChatGPT to write code for this challenge.
